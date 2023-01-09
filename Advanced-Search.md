@@ -9,6 +9,11 @@ By default, whatever you write in the search box is matched against all the titl
 
 Adding this to your search will limit the results to the games added to your favourites.
 
+### NSFW and SFW filters
+`!nsfw` and `!sfw`
+
+Adding one of these to your search will limit the results to games tagged as NSFW or SFW respectively.
+
 ### Tag search
 `!tag:<names>`, `!tags:<names>`, `!t:<names>`
 
